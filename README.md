@@ -38,7 +38,7 @@ The machine learning implementation was developed collaboratively and is maintai
 
 The project includes a Streamlit application intended to provide an interactive interface for exploring the machine learning-based return prediction functionality.
 
-**Live Demo:** [https://your-app-name.streamlit.app/](https://ecommercereturnintelligence-rr5qwuuwg4ufhqddvzbbal.streamlit.app/)
+**Live Demo:** [Open Streamlit App](https://ecommercereturnintelligence-rr5qwuuwg4ufhqddvzbbal.streamlit.app/)
 
 **Source Code:** [https://github.com/krishnenduts34/ECommerce_Return_Intelligence](https://github.com/krishnenduts34/ECommerce_Return_Intelligence)
 ## My Contribution
@@ -50,4 +50,4 @@ The project includes a Streamlit application intended to provide an interactive 
 
 ## Project Status
 
-Data analysis and visualization completed. Machine learning implementation and interactive application maintained in the linked collaborative repository.ji
+Data analysis and visualization completed. Machine learning implementation and interactive application maintained in the linked collaborative repository.

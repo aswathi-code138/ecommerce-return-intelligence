@@ -26,9 +26,8 @@ The project combines data cleaning, exploratory data analysis (EDA), visualizati
 
 ## Project Structure
 
-- `Ecommerce_Return_Analysis.ipynb` – Data cleaning, preprocessing and exploratory data analysis.
-- `returns_sustainability_dataset.csv` – Dataset used for analysis.
-
+- `ECommerce_Return_Intelligence/Ecommerce_Return_Analysis.ipynb` – Data cleaning, preprocessing and EDA.
+- `ECommerce_Return_Intelligence/returns_sustainability_dataset.csv` – Dataset used for analysis.
 ## Machine Learning Implementation
 
 The machine learning implementation was developed collaboratively and is maintained in a separate GitHub repository.
@@ -38,7 +37,7 @@ The machine learning implementation was developed collaboratively and is maintai
 
 The project includes a Streamlit application intended to provide an interactive interface for exploring the machine learning-based return prediction functionality.
 
-**Live Demo:** [Open Streamlit App](https://ecommercereturnintelligence-rr5qwuuwg4ufhqddvzbbal.streamlit.app/)
+**Live Demo:** [Open E-commerce Return Intelligence App](https://ecommercereturnintelligence-rr5qwuuwg4ufhqddvzbbal.streamlit.app/)
 
 **Source Code:** [https://github.com/krishnenduts34/ECommerce_Return_Intelligence](https://github.com/krishnenduts34/ECommerce_Return_Intelligence)
 ## My Contribution
